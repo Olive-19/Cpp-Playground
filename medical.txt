@@ -1,0 +1,2 @@
+ID: 1Name: ParacetamolQuantity: 10Price: 100
+ID: 2Name: SaduriQuantity: 5Price: 150
