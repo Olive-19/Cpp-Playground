@@ -1,8 +1,8 @@
 1
-Attend Sufi Night
+Upload repo on GitHub
 2
 Meet friends
 3
 Complete DSA Course
 4
-Complete MongoDB
+Complete MySQL
